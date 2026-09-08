@@ -1,13 +1,3 @@
-<p align="center">
-  <picture>
-    <img
-      src="documentation/images/logo.png"
-      alt="dinmukhamednurkaliyev-logo"
-      width="420"
-    >
-  </picture>
-</p>
-
 ## About
 Software Engineer with experience building end-to-end applications across web and cross-platform environments.
 
