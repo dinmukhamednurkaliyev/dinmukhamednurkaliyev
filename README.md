@@ -5,8 +5,8 @@ My work includes developing application features, integrating APIs, working with
 
 ## Contacts
 
+- Website: [dinmukhamed.github.io](https://dinmukhamednurkaliyev.github.io/)
 - LinkedIn: [linkedin.com/in/dinmukhamednurkaliyev]([linkedin.com/in/dinmukhamednurkaliyev](https://www.linkedin.com/in/dinmukhamed-nurkaliyev-949666426/))
-- Portfolio: [dinmukhamed.github.io](https://dinmukhamednurkaliyev.github.io/)
 
 ## Skills
 
