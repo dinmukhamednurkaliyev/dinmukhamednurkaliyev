@@ -10,9 +10,7 @@ My work includes developing application features, integrating APIs, working with
 ## Technologies
 
 ![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vue.js&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Pinia](https://img.shields.io/badge/Pinia-FFD859?logo=pinia&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
