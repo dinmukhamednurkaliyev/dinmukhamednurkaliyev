@@ -1,16 +1,17 @@
-Software Engineer with experience building end-to-end applications across web and cross-platform environments.
+<h1 align="center">Dinmukhamed Nurkaliyev</h1>
 
-My work includes developing application features, integrating APIs, working with data, and maintaining existing systems. I focus on clear architecture, maintainable code, and reliable implementation.
+<p align="center">
+  <strong>Software Engineer</strong>
+</p>
 
-## Contacts
+<p align="center">
+  Design, development, and maintenance of software systems
+  with an emphasis on architecture, reliability,
+  and long-term maintainability.
+</p>
 
-- Website: [dinmukhamed.github.io](https://dinmukhamednurkaliyev.github.io/)
-- LinkedIn: [linkedin.com/in/dinmukhamednurkaliyev]([linkedin.com/in/dinmukhamednurkaliyev](https://www.linkedin.com/in/dinmukhamed-nurkaliyev-949666426/))
-
-## Technologies
-
-![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?logo=vue.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Pinia](https://img.shields.io/badge/Pinia-FFD859?logo=pinia&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+<p align="center">
+  <a href="https://dinmukhamednurkaliyev.github.io/">Website</a>
+  ·
+  <a href="https://www.linkedin.com/in/dinmukhamed-nurkaliyev-949666426/">LinkedIn</a>
+</p>
